@@ -1,8 +1,7 @@
 Welcome to the Rock-Paper-Scissors-BLACKBULLS wiki!
- 
-"Analyzing Strategies and Outcomes in the Rock, Paper, Scissors Game: A Game Theory Approach"
+
                                                                                EXECUTIVE SUMMARY 
-Problem: Lack of comprehensive understanding of strategies and outcomes in the Rock, Paper, Scissors game, hindering effective prediction and strategizing.
+Problem: Lack of comprehensive understanding of strategies and outcome* * * s in the Rock, Paper, Scissors game, hindering effective prediction and strategizing.
 
 Solution: Apply game theory principles to analyze common strategies, their effectiveness, and develop a decision-making framework for players. Expected benefits include improved strategic decision-making, insights into game dynamics, and educational value in teaching game theory concepts.
                                                                                     OBJECTIVES 
