@@ -1,7 +1,6 @@
 Welcome to the Rock-Paper-Scissors-BLACKBULLS wiki!
-
                                                                                EXECUTIVE SUMMARY 
-Problem: Lack of comprehensive understanding of strategies and outcome* * * s in the Rock, Paper, Scissors game, hindering effective prediction and strategizing.
+Problem: Lack of comprehensive understanding of strategies and outcomes in the Rock, Paper, Scissors game, hindering effective prediction and strategizing.
 
 Solution: Apply game theory principles to analyze common strategies, their effectiveness, and develop a decision-making framework for players. Expected benefits include improved strategic decision-making, insights into game dynamics, and educational value in teaching game theory concepts.
                                                                                     OBJECTIVES 
@@ -138,6 +137,9 @@ Value Proposition:
 This project has several key value propositions. It will contribute to the field of game theory by providing a real-world example of strategic interaction. It will help players develop better strategies for playing the game and improve their decision-making skills. The project also has educational value, helping students and researchers learn about game theory concepts in a simple and engaging context. Additionally, insights from the analysis could potentially be applied in the entertainment industry to design more engaging games.
 Potential Impact:
 The analysis of strategies and outcomes in Rock, Paper, Scissors using a game theory approach has the potential to impact various fields and industries. It can lead to better strategies, improved decision-making, and new insights into strategic interactions. The project can also have implications for game design and educational practices, enriching the understanding of strategic thinking in simple games.
-Call to Action:
+ Call to Action:
 I request approval to proceed with this project and would appreciate any feedback or suggestions for improvement. This project has the potential to make valuable contributions to the fields of game theory, game design, and education, and I am excited about the opportunity to explore these topics further.
+
+
+
 
